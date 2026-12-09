@@ -1,0 +1,59 @@
+:root {
+  color-scheme: light dark;
+  --paper: #f9f7f1;
+  --ink: #292a24;
+  --muted: #5c6155;
+  --line: #c9cbbf;
+  --accent: #365343;
+  --on-accent: #fff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #20231f;
+    --ink: #eeeee6;
+    --muted: #b7bdaf;
+    --line: #525a4d;
+    --accent: #b1cdac;
+    --on-accent: #1f3223;
+  }
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto;
+  padding: 0 clamp(1.25rem, 5vw, 4rem) 4rem;
+  max-width: 72rem;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.1rem/1.5 "Source Sans 3", sans-serif;
+}
+header { padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
+a { color: var(--accent); text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.masthead, h1, .articles a, .article-text { font-family: Spectral, Georgia, serif; }
+.masthead { color: var(--ink); font-size: 1.3rem; text-decoration: none; }
+main { max-width: 46rem; margin: clamp(2.5rem, 8vw, 6rem) auto 0; }
+.title-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
+h1 { font-size: clamp(2.6rem, 6vw, 4rem); line-height: 1.12; font-weight: 400; letter-spacing: -0.04em; margin: 0; overflow-wrap: anywhere; }
+.back { display: inline-block; margin-bottom: 1.5rem; }
+.button {
+  display: inline-block; background: var(--accent); color: var(--on-accent);
+  border: 0; border-radius: 0.3rem; padding: 0.6rem 1.05rem;
+  font: inherit; font-weight: 600; text-decoration: none; cursor: pointer;
+}
+.button:disabled { opacity: 0.7; cursor: wait; }
+.empty, .articles { margin: 2rem 0 0; padding: 1.25rem 0 0; border-top: 1px solid var(--line); }
+.empty { color: var(--muted); }
+.articles { list-style: none; padding-top: 0; }
+.articles li { border-bottom: 1px solid var(--line); }
+.articles a { display: block; padding: 1rem 0; font-size: 1.5rem; overflow-wrap: anywhere; }
+form { margin-top: 2rem; display: grid; gap: 0.4rem; }
+label { font-weight: 600; }
+input, textarea {
+  width: 100%; background: var(--paper); color: var(--ink); font: inherit;
+  border: 1px solid var(--line); border-radius: 0.25rem; padding: 0.7rem; margin-bottom: 0.85rem;
+}
+textarea { resize: vertical; }
+form button { justify-self: start; }
+.article-text { margin-top: 2rem; font-size: 1.25rem; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }

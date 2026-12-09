@@ -1,0 +1,19 @@
+{
+  "extraKnownMarketplaces": {
+    "daedalus": {
+      "source": {
+        "source": "github",
+        "repo": "opencacap/daedalus",
+        "ref": "63a0481210f885ed9afe137e8a4b6622341e21b0"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "daedalus-core@daedalus": true,
+    "daedalus-typescript@daedalus": true,
+    "daedalus-react@daedalus": true,
+    "daedalus-nextjs@daedalus": true,
+    "daedalus-frontend@daedalus": true,
+    "daedalus-writing@daedalus": true
+  }
+}
