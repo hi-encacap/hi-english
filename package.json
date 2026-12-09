@@ -11,7 +11,8 @@
     "start": "next start --hostname 127.0.0.1",
     "lint": "eslint .",
     "typecheck": "next typegen && tsc --noEmit",
-    "setup:daedalus": "node scripts/setup-daedalus.mjs"
+    "setup:daedalus": "node scripts/setup-daedalus.mjs",
+    "setup:product-skills": "npx --yes skills@1.10.1 install --frozen-lockfile --agent codex claude-code && uv run --no-cache .agents/skills/bmad/scripts/setup.py --project-root . --skill .agents/skills/bmad --root .agents/skills"
   },
   "dependencies": {
     "@fontsource/source-sans-3": "^5.2.0",

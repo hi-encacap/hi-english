@@ -5,3 +5,12 @@ next-env.d.ts
 data/
 .env*
 !.env.example
+
+# Installed from skills-lock.json by npm run setup:product-skills.
+/.agents/skills/bmad*
+/.agents/skills/bmod-*
+/.claude/skills/bmad*
+/.claude/skills/bmod-*
+/_bmad/scripts/
+/_bmad/method/scripts/
+/_bmad/render/

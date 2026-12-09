@@ -1,0 +1,9 @@
+[core]
+project_name = "hi-english"
+output_folder = "{project-root}/_bmad-output"
+
+[modules.core-tools]
+design_system = "{project-root}/src/app/globals.css"
+
+[modules.method]
+repo_topology = "monorepo"

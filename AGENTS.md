@@ -6,6 +6,8 @@ Use the English and Vietnamese product briefs linked from the README for product
 
 The Daedalus plugin selection and installation command are documented in the [README](README.md#daedalus). For `daedalus-core:code-review`, use the [repository review configuration](docs/agents/code-review.md).
 
+For discovery, requirements, story slicing, or UX, use the corresponding [BMAD product skill](README.md#product-skills). On a fresh clone, `npm run setup:product-skills` restores the four specialists and their shared tools.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know

@@ -44,3 +44,18 @@ The project uses the [opencacap/daedalus marketplace](https://github.com/opencac
 | `daedalus-react`, `daedalus-frontend` | Reader UI, accessibility, and browser testing |
 | `daedalus-core` | Code review using the [project checks and briefs](docs/agents/code-review.md) |
 | `daedalus-writing` | Editing English and Vietnamese documentation |
+
+## Product skills
+
+This project uses four specialists from [BMAD Method v7.2.1](https://github.com/bmad-code-org/BMAD-METHOD/tree/v7.2.1). Run `npm run setup:product-skills` from the repository root with Node.js, Git, and [uv](https://docs.astral.sh/uv/) available. It restores the [locked skills](skills-lock.json) for Codex and Claude Code and initializes BMAD's project runtime. Open a fresh session in this repository to use them.
+
+| Role | Skill | Ví dụ cho hi-english |
+| --- | --- | --- |
+| Mary · Business Analyst | `bmad-agent-analyst` | Đọc brief tiếng Việt, chỉ ra giả định nào về việc tra từ giữa bài cần kiểm chứng trước. |
+| John · Product Manager | `bmad-agent-pm` | Từ brief, viết PRD cho việc lưu cụm từ kèm câu gốc. Chốt phạm vi bản đầu và tiêu chí thành công. |
+| Sofia · Product Owner | `bmad-agent-po` | Tách PRD đó thành user story, viết tiêu chí chấp nhận và xếp thứ tự theo phụ thuộc. |
+| Sally · UX Designer | `bmad-agent-ux-designer` | Vẽ luồng chọn một cụm từ, xem nghĩa rồi quay lại đúng đoạn đang đọc trên điện thoại. |
+
+For example, start with `$bmad-agent-analyst` in Codex or `/bmad-agent-analyst` in Claude Code. Point it to [the Vietnamese brief](docs/vi/prd/01.brief.md). BMAD writes new planning artifacts under `_bmad-output/` by default. The [project configuration](_bmad/config.toml) points design work to the app's existing CSS.
+
+The installation includes the four roles, their module records, the setup and document tools, and Mary's brainstorming and research tools. Dean Peters' library also covers PRDs, stories, and journey maps. Anthropic's Product Management plugin covers specs, research, and prioritization. BMAD covers those needs here in one workflow. [Dean Peters' skill catalog](https://github.com/deanpeters/Product-Manager-Skills/tree/837706eb44961c80c651652d7fe6c06dfd10a78c/skills) · [Anthropic's Product Management plugin](https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/product-management)
