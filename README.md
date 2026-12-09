@@ -4,11 +4,12 @@ A personal English–Vietnamese reader for articles you want to understand. Get 
 
 Ứng dụng đọc song ngữ Anh–Việt dành cho những bài viết bạn thật sự muốn hiểu. Khi gặp đoạn khó, bạn có thể xem giải thích ngay trong bài, lưu một cách diễn đạt cùng câu gốc rồi thử dùng lại vài ngày sau.
 
-## Product brief · Tài liệu sản phẩm
+## Product documents · Tài liệu sản phẩm
 
 | English | Tiếng Việt |
 | --- | --- |
-| [Read the product brief](docs/en/prd/01.brief.md) | [Đọc bản mô tả sản phẩm](docs/vi/prd/01.brief.md) |
+| [Product brief](docs/product/en/01.brief.md) | [Bản mô tả sản phẩm](docs/product/vi/01.brief.md) |
+| [First-release PRD](docs/product/en/02.prd.md) | [PRD bản đầu](docs/product/vi/02.prd.md) |
 
 ## Run locally · Chạy trên máy
 
@@ -56,6 +57,6 @@ This project uses four specialists from [BMAD Method v7.2.1](https://github.com/
 | Sofia · Product Owner | `bmad-agent-po` | Tách PRD đó thành user story, viết tiêu chí chấp nhận và xếp thứ tự theo phụ thuộc. |
 | Sally · UX Designer | `bmad-agent-ux-designer` | Vẽ luồng chọn một cụm từ, xem nghĩa rồi quay lại đúng đoạn đang đọc trên điện thoại. |
 
-For example, start with `$bmad-agent-analyst` in Codex or `/bmad-agent-analyst` in Claude Code. Point it to [the Vietnamese brief](docs/vi/prd/01.brief.md). BMAD writes new planning artifacts under `_bmad-output/` by default. The [project configuration](_bmad/config.toml) points design work to the app's existing CSS.
+For example, start with `$bmad-agent-analyst` in Codex or `/bmad-agent-analyst` in Claude Code. Point it to [the Vietnamese brief](docs/product/vi/01.brief.md). BMAD writes new planning artifacts under `_bmad-output/` by default. The [project configuration](_bmad/config.toml) points design work to the app's existing CSS.
 
 The installation includes the four roles, their module records, the setup and document tools, and Mary's brainstorming and research tools. Dean Peters' library also covers PRDs, stories, and journey maps. Anthropic's Product Management plugin covers specs, research, and prioritization. BMAD covers those needs here in one workflow. [Dean Peters' skill catalog](https://github.com/deanpeters/Product-Manager-Skills/tree/837706eb44961c80c651652d7fe6c06dfd10a78c/skills) · [Anthropic's Product Management plugin](https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/product-management)

@@ -1,0 +1,44 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Reopen an exact original passage"
+covers = ["E01-REQ-01","E01-REQ-02"]
+okrs = ["OKR-1"]
+invariants = ["INV-1","INV-2","INV-3"]
+context = ["docs/product/en/02.prd.md","_bmad-output/initiative-english-through-articles/tickets/epic-add-and-resume-an-article/epic-add-and-resume-an-article.md"]
+after = []
+hitl = false
+risk = "medium"
+description = "Readers can return to a specific passage even if another passage uses the same words."
+verify = "Use both a new article and an existing library record with two paragraphs containing the same expression. Open the second passage by its reference after a restart. The reference targets the second occurrence, even if both paragraphs fit on screen. Both references remain distinct; the title, article link, original text and paragraph order are unchanged."
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Resume each article where reading stopped"
+covers = ["E01-REQ-03","E01-REQ-04"]
+okrs = ["OKR-1"]
+invariants = ["INV-2","INV-3"]
+context = ["docs/product/en/02.prd.md","_bmad-output/initiative-english-through-articles/tickets/epic-add-and-resume-an-article/epic-add-and-resume-an-article.md"]
+after = [1]
+hitl = false
+risk = "medium"
+description = "Readers continue each article independently without having to locate the last paragraph again."
+verify = "Read A to the second occurrence, read B to a different passage, then close and restart the app. Open both from the library. Move A again and repeat. Each article opens with its own last passage visible; A's newer stop replaces its earlier one. A new article and a legacy article without history start at the beginning."
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "Keep optional source attribution"
+covers = ["E01-REQ-05","E01-REQ-06","E01-REQ-07"]
+okrs = ["OKR-1"]
+invariants = ["INV-1","INV-3","INV-5"]
+context = ["docs/product/en/02.prd.md","_bmad-output/initiative-english-through-articles/tickets/epic-add-and-resume-an-article/epic-add-and-resume-an-article.md"]
+after = []
+hitl = false
+risk = "low"
+description = "Readers can identify where an article came from without importing it from the web."
+verify = "Save a title and pasted text with a test HTTPS source with a request log; restart and reopen. Repeat without a URL, then try a URL with an empty body. The first article displays the supplied source link and pasted text and its source receives no requests during saving or reopening. The second opens without attribution. URL alone does not create an article."
+refine = true

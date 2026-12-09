@@ -1,0 +1,44 @@
+[[epic]]
+id = 1
+slug = "epic-add-and-resume-an-article"
+title = "Add and resume an article"
+description = "Open a pasted article from the local library at the passage where reading stopped, with its source attribution when supplied."
+covers = ["CAP-1"]
+okrs = ["OKR-1"]
+after = []
+
+[[epic]]
+id = 2
+slug = "epic-read-aligned-passages"
+title = "Read aligned passages"
+description = "Read English on the left and Vietnamese on the right, aligned by paragraph or section. On narrow screens reveal Vietnamese below its original. Allow either language alone or translation of one passage. Give the article most of the screen; offer type size, line width and light/dark controls, and remember reading mode."
+covers = ["CAP-2"]
+okrs = ["OKR-1","OKR-2"]
+after = [{ epic = 1, needs = "addressable original passages" }]
+
+[[epic]]
+id = 3
+slug = "epic-understand-a-selection"
+title = "Understand a selection"
+description = "Select a word, phrase or sentence for a short Vietnamese explanation beside the article. Request an example, clause analysis or a follow-up grounded in that selection without moving away."
+covers = ["CAP-3"]
+okrs = ["OKR-2"]
+after = [{ epic = 1, needs = "the selected passage and its surrounding original text" }]
+
+[[epic]]
+id = 4
+slug = "epic-keep-an-expression-in-context"
+title = "Keep an expression in context"
+description = "Choose which expressions or sentence patterns enter the vocabulary collection. Find each with its original sentence, contextual meaning and exact passage reference. On request, show IPA, collocations, usage patterns, register and nuance."
+covers = ["CAP-4"]
+okrs = ["OKR-1","OKR-3"]
+after = [{ epic = 1, needs = "stable references to distinct passage occurrences" }]
+
+[[epic]]
+id = 5
+slug = "epic-review-an-article"
+title = "Review an article"
+description = "Recall the author's idea, then try an expression or pattern from the same article in a different context before checking the answer and its source."
+covers = ["CAP-5"]
+okrs = ["OKR-1","OKR-3"]
+after = [{ epic = 4, needs = "deliberately saved items with original sentences and passage references" }]
